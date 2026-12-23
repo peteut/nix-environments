@@ -61,14 +61,13 @@ let
       bison
       flex
       pkg-config
-    ] ++ (with pkgs.xorg; [
-      libX11
-      libXext
-      libXrender
-      libXi
-      libXtst
+      libx11
+      libxext
+      libxrender
+      libxi
+      libxtst
       libxcb
-    ]) ++ extraPkgs;
+    ] ++ extraPkgs;
     multiPkgs = ps: [ ];
     extraOutputsToInstall = [ "dev" ];
     profile =
